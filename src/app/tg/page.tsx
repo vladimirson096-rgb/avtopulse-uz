@@ -1,6 +1,9 @@
 import { TelegramMiniAppView } from "@/components/TelegramMiniAppView";
-import { DEFAULT_SERVICES, DEFAULT_SITE_CONTENT } from "@/data/default-site";
+import { getSiteData } from "@/lib/db";
 
-export default function TelegramMiniAppPage() {
-  return <TelegramMiniAppView content={DEFAULT_SITE_CONTENT} services={DEFAULT_SERVICES} />;
+export const dynamic = "force-dynamic";
+
+export default async function TelegramMiniAppPage() {
+  const { content, services } = await getSiteData();
+  return <TelegramMiniAppView content={content} services={services} />;
 }

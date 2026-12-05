@@ -33,11 +33,11 @@
 ---
 
 ## Шаг 4. Логика AI-ассистента (DB-First + Gemini 3.1 Flash Lite) и рабочий CRUD Админ-панели
-- [ ] **4.1.** Реализовать `src/lib/db.ts` (подключение `@neondatabase/serverless`) и `src/lib/ai.ts` (`gemini-3.1-flash-lite` через `@google/genai` + опциональный Groq fallback).
-- [ ] **4.2.** Реализовать `/api/assistant`: поиск ответа в таблице `qa_knowledge`; если найден — возврат из БД (`source: 'database'`); если нет — генерация ответа в Gemini 3.1 Flash Lite и сохранение пары вопрос/ответ в `qa_knowledge` (`source: 'gemini'`).
-- [ ] **4.3.** Реализовать `/api/site` и защищённые эндпоинты `/api/admin/auth`, `/api/admin/content`, `/api/admin/qa`, `/api/admin/messages` (добавление, редактирование, удаление вопросов AI, контента сайта, услуг и сообщений пользователей).
-- [ ] **4.4.** Подключить публичный сайт и админ-панель к реальному API Neon DB.
-- [ ] **4.5.** Сделать коммит Шага 4 и push в GitHub.
+- [x] **4.1.** Реализовать `src/lib/db.ts` (подключение `@neondatabase/serverless`) и `src/lib/ai.ts` (`gemini-3.1-flash-lite` через `@google/genai` + опциональный Groq fallback).
+- [x] **4.2.** Реализовать `/api/assistant`: поиск ответа в таблице `qa_knowledge`; если найден — возврат из БД (`source: 'database'`); если нет — генерация ответа в Gemini 3.1 Flash Lite и сохранение пары вопрос/ответ в `qa_knowledge` (`source: 'gemini'`).
+- [x] **4.3.** Реализовать `/api/site` и защищённые эндпоинты `/api/admin/auth`, `/api/admin/content`, `/api/admin/qa`, `/api/admin/messages` (добавление, редактирование, удаление вопросов AI, контента сайта, услуг и сообщений пользователей).
+- [x] **4.4.** Подключить публичный сайт и админ-панель к реальному API Neon DB.
+- [x] **4.5.** Сделать коммит Шага 4 и push в GitHub.
 
 ---
 
