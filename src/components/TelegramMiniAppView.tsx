@@ -207,8 +207,8 @@ export function TelegramMiniAppView({ content, services }: TelegramMiniAppViewPr
                       <p className="truncate text-[14px] font-medium text-[#F2F4F7]">{srv.title}</p>
                       <p className="mt-0.5 text-[12px] text-[#6E7787]">{srv.category}</p>
                     </div>
-                    <div className="mt-2 flex items-center justify-between">
-                      <span className="font-mono-num text-[14px] font-medium text-[#F2F4F7]">
+                    <div className="mt-2 flex items-center justify-between gap-2">
+                      <span className="font-mono-num text-[13px] font-medium whitespace-nowrap text-[#F2F4F7]">
                         от {formatUzs(srv.priceUzs)}
                       </span>
                       <button
@@ -217,7 +217,7 @@ export function TelegramMiniAppView({ content, services }: TelegramMiniAppViewPr
                           setServiceTitle(srv.title);
                           setTab("booking");
                         }}
-                        className="rounded-lg bg-[#E85D04] px-2.5 py-1 text-[12px] font-medium text-white"
+                        className="shrink-0 rounded-lg bg-[#E85D04] px-2.5 py-1 text-[12px] font-medium text-white"
                       >
                         Записаться
                       </button>

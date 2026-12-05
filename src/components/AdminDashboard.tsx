@@ -567,6 +567,10 @@ export function AdminDashboard({
                         <div key={msg.id} className="glass-panel rounded-2xl p-5" data-testid={`msg-row-${msg.id}`}>
                           {isEditing ? (
                             <div className="space-y-3">
+                              <div className="flex flex-wrap items-center gap-2 text-[14px]">
+                                <span className="font-medium text-[#F2F4F7]">{msg.clientName}</span>
+                                <span className="font-mono-num text-[13px] text-[#E85D04]">{msg.phone}</span>
+                              </div>
                               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                                 <select
                                   value={editMsgDraft.status}

@@ -5,6 +5,7 @@ out
 .vercel
 playwright-report
 test-results
+screenshots
 *.tsbuildinfo
 next-env.d.ts
 .neon
