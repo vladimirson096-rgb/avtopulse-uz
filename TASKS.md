@@ -25,10 +25,10 @@
 ---
 
 ## Шаг 3. Настройка базы данных Neon PostgreSQL через CLI
-- [ ] **3.1.** Авторизоваться / создать проект и базу данных в **Neon** через `neonctl` CLI, получить connection string и записать в `.env.local`.
-- [ ] **3.2.** Написать SQL-схему (`db/schema.sql`) и скрипт миграции + сидинга (`db/migrate.mjs`, `db/seed.mjs`) для таблиц `site_content`, `services`, `qa_knowledge`, `feedback_messages`.
-- [ ] **3.3.** Применить миграции и сид к базе данных Neon, проверить таблицы через SQL/CLI.
-- [ ] **3.4.** Сделать коммит Шага 3 и push в GitHub.
+- [x] **3.1.** Авторизоваться / создать проект и базу данных в **Neon** через `neonctl` CLI, получить connection string и записать в `.env.local`.
+- [x] **3.2.** Написать SQL-схему (`db/schema.sql`) и скрипт миграции + сидинга (`db/migrate.mjs`, `db/seed.mjs`) для таблиц `site_content`, `services`, `qa_knowledge`, `feedback_messages`.
+- [x] **3.3.** Применить миграции и сид к базе данных Neon, проверить таблицы через SQL/CLI.
+- [x] **3.4.** Сделать коммит Шага 3 и push в GitHub.
 
 ---
 
